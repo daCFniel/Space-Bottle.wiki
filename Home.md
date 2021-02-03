@@ -1,4 +1,11 @@
-Welcome to the Space-Bottle wiki!
+# Welcome to the _Space Bottle_ wiki!
 
-![alt text](https://https://github.com/daCFniel/Space-Bottle/blob/master/img/controls_wsad.png)
-<img src="https://https://github.com/daCFniel/Space-Bottle/blob/master/img/controls_wsad.png">
+***
+
+## Controls (default)
+
+![Controls](https://github.com/daCFniel/Space-Bottle/blob/master/img/controls_wsad.png)
+
+## Enemies and Collectables
+
+![Infographic](https://github.com/daCFniel/Space-Bottle/blob/master/img/sheet.png)
